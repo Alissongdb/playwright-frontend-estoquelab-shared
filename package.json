@@ -1,0 +1,21 @@
+{
+  "name": "playwright-frontend-estoquelab-shared",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "test:auth": "playwright test --grep @auth",
+    "test:report": "playwright test --grep @report",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report:allure": "allure generate allure-results --clean -o allure-report",
+    "report:allure:open": "allure open allure-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "allure-playwright": "^3.3.0",
+    "typescript": "^5.9.3",
+    "@types/node": "^22.19.0"
+  }
+}
